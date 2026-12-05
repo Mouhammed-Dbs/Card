@@ -1,90 +1,395 @@
-<!DOCTYPE html>
-<html lang="en" >
-<head>
-    <meta charset="UTF-8">
-    <title>Mouhammed Dbs</title>
-    <meta name="viewport" content="width=device-width,height=device-height,initial-scale=1.0"/>
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css'>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <!-- partial:index.partial.html -->
-    <aside class="profile-card">
-        <header>
-          <!-- here’s the avatar -->
-          <a target="_blank" href="#">
-            <img src="./img/me.jpg" class="hoverZoomLink">
-          </a>
-
-          <!-- the username -->
-          <h1>
-              Mouhammed Dbs
-          </h1>
-
-          <!-- and role or location -->
-          <h2>
-              Syria 
-          </h2>
-
-        </header>
-
-        <!-- bit of a bio; who are you? -->
-        <div class="profile-bio">
-
-          <p>
-            Android Developer, Back End Developer, Frontend Developer
-            <br>
-            For more details, check my accounts below..
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101311" />
+    <title>Mouhammed Dbs — Full-stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Mouhammed Dbs — Informatics Engineer and full-stack developer. Explore professional experience and projects in web, mobile, backend systems, AI and Web3."
+    />
+    <meta property="og:title" content="Mouhammed Dbs — Software Developer" />
+    <meta
+      property="og:description"
+      content="From interfaces to infrastructure. Explore my work across web, mobile, AI and interactive worlds."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mouhammed-dbs.github.io/Card/" />
+    <link rel="canonical" href="https://mouhammed-dbs.github.io/Card/" />
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">انتقل إلى المحتوى</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#home" aria-label="Mouhammed Dbs home" dir="ltr"
+        ><span class="brand-mark">m<span>.</span></span
+        ><span>MOUHAMMED<br /><b>DBS</b></span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#work" data-i18n="navWork">المشاريع</a
+        ><a href="#experience" data-i18n="experienceNav">الخبرة</a
+        ><a href="#skills" data-i18n="navSkills">المهارات</a
+        ><a href="#about" data-i18n="navAbout">عني</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="language"
+          id="language"
+          type="button"
+          aria-label="Switch to English"
+        >
+          EN</button
+        ><a class="contact-link" href="#contact" data-i18n="talk">لنتحدث</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="tiny-cross">✳</span
+            ><span data-i18n="role"
+              >مهندس معلوماتية · تطوير متكامل · سوريا</span
+            >
           </p>
-
+          <p class="intro" data-i18n="hello">
+            محمد دبس — مهندس برمجيات ومطوّر متكامل.
+          </p>
+          <h1 id="hero-title" data-i18n="headline">
+            مطوّر برمجيات<br />من الفكرة<br /><em>إلى المنتج.</em>
+          </h1>
+          <p class="hero-description" data-i18n="heroDescription">
+            أساعد الفرق وأصحاب المشاريع على بناء تطبيقات ويب وموبايل، أنظمة
+            خلفية وتكاملات تربط المنتج ببعضه.
+          </p>
+          <div class="hero-buttons">
+            <a class="button primary" href="#work" data-i18n="explore"
+              >استكشف أعمالي</a
+            ><a
+              class="button secondary"
+              href="mailto:mouhammeddbs@gmail.com"
+              data-i18n="getInTouch"
+              >تواصل معي</a
+            >
+          </div>
+          <div class="hero-footnote" dir="ltr">
+            <span>WEB</span><i></i><span>MOBILE</span><i></i><span>AI</span
+            ><i></i><span>WEB3</span>
+          </div>
         </div>
-
-        <!-- some social links to show off -->
-        <ul class="profile-social-links">
-          <li>
-            <a target="_blank" href="mailto:mouhammeddbs@gmail.com">
-              <i class="fa fa-envelope fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://www.facebook.com/mouhammed.dbs/">
-              <i class="fa fa-facebook fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://twitter.com/MouhammedDbs">
-              <i class="fa fa-twitter fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://github.com/Mouhammed-Dbs">
-              <i class="fa fa-github fa-lg"></i>
-            </a>
-          </li>
-           <li>
-            <a target="_blank" href="https://www.linkedin.com/in/mouhammed-dbs/">
-              <i class="fa fa-linkedin fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://t.me/MouhammedDbs">
-              <i class="fa fa-telegram fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://www.instagram.com/mouhammed.dbs/">
-              <i class="fa fa-instagram fa-lg"></i>
-            </a>
-          </li>
-          <li>
-            <a target="_blank" href="https://discord.gg/3BcGm2Zj">
-              <i class="fa fa-discord fa-lg"></i>
-            </a>
-          </li>
-        </ul>
-    </aside>
-
-    </body>
+        <div class="hero-visual" aria-hidden="true" dir="ltr">
+          <div class="visual-top">
+            <span>THE BUILD SPACE</span><span>〈 / 〉</span>
+          </div>
+          <div class="orbital">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="sphere" id="sphere"></div>
+            <div class="sphere-core">m<span>.</span></div>
+            <span class="orbit-label label-web">&lt;web /&gt;</span
+            ><span class="orbit-label label-mobile">{ mobile }</span
+            ><span class="orbit-label label-ai">[ intelligence ]</span
+            ><span class="spark spark-one">+</span
+            ><span class="spark spark-two">+</span>
+          </div>
+          <div class="visual-bottom">
+            <span>IDEA<i></i>CODE<i></i>EXPERIENCE</span
+            ><span>CREATIVE / TECHNICAL</span>
+          </div>
+        </div>
+      </section>
+      <div class="discipline-strip">
+        <div class="wrap" dir="ltr">
+          <span>Full-stack development</span><b>✳</b
+          ><span>Mobile experiences</span><b>✳</b><span>Interactive worlds</span
+          ><b>✳</b><span>Applied AI</span>
+        </div>
+      </div>
+      <section class="fit-section section wrap" aria-labelledby="fit-title">
+        <p class="eyebrow" data-i18n="fitEyebrow">
+          للفرق والشركات وأصحاب المشاريع
+        </p>
+        <h2 id="fit-title" data-i18n="fitTitle">
+          كيف أساهم في مشروعك<span>.</span>
+        </h2>
+        <div class="fit-grid">
+          <article>
+            <span class="fit-symbol" aria-hidden="true">&lt;/&gt;</span>
+            <h3 data-i18n="fit1">منتج ويب متكامل</h3>
+            <p data-i18n="fit1Text">
+              واجهات واضحة، لوحات إدارة وواجهات برمجية متصلة بالبيانات.
+            </p>
+          </article>
+          <article>
+            <span class="fit-symbol" aria-hidden="true">[ ]</span>
+            <h3 data-i18n="fit2">تطبيقات وتجارب متعددة المنصات</h3>
+            <p data-i18n="fit2Text">
+              تطبيقات Flutter وAndroid، مع خدمات مشتركة وتجارب ويب تدعم العربية
+              واتجاه RTL.
+            </p>
+          </article>
+          <article>
+            <span class="fit-symbol" aria-hidden="true">{+}</span>
+            <h3 data-i18n="fit3">تكاملات وأنظمة متخصصة</h3>
+            <p data-i18n="fit3Text">
+              بوتات Telegram، معالجة بيانات وذكاء اصطناعي، وتجارب 3D وWeb3 حسب
+              احتياج المنتج.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section
+        class="work-section wrap section"
+        id="work"
+        aria-labelledby="work-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="workEyebrow">خبرة تظهر في المشاريع</p>
+            <h2 id="work-title" data-i18n="workTitle">
+              أنظمة ومنتجات<br />بأكثر من بُعد<span>.</span>
+            </h2>
+          </div>
+          <p class="section-description" data-i18n="workDescription">
+            نماذج عملية من تطوير الواجهات والأنظمة والموبايل والذكاء الاصطناعي.
+          </p>
+        </div>
+        <div class="work-controls">
+          <div
+            class="filters"
+            role="group"
+            aria-label="Project filters"
+            id="filters"
+          ></div>
+          <label class="search"
+            ><span aria-hidden="true">⌕</span
+            ><input
+              id="project-search"
+              type="search"
+              placeholder="ابحث عن مشروع أو تقنية"
+              aria-label="ابحث عن مشروع أو تقنية"
+          /></label>
+        </div>
+        <p class="results-note" id="results-note" aria-live="polite"></p>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="work-more">
+          <button
+            class="button secondary"
+            id="show-all"
+            type="button"
+            data-i18n="allProjects"
+          >
+            استعرض جميع المشاريع
+          </button>
+          <p data-i18n="privacyNote">
+            المشاريع الخاصة معروضة بملخصات فقط؛ الكود والتفاصيل الداخلية تبقى
+            خاصة.
+          </p>
+        </div>
+        <noscript
+          ><p>
+            Explore projects on
+            <a href="https://github.com/Mouhammed-Dbs">GitHub</a> and
+            <a href="https://gitlab.com/Mouhammed-Dbs">GitLab</a>. Enable
+            JavaScript for the project collection.
+          </p></noscript
+        >
+      </section>
+      <section
+        class="experience-section section wrap"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="experienceEyebrow">
+              مسار مهني وأساس أكاديمي
+            </p>
+            <h2 id="experience-title" data-i18n="experienceTitle">
+              خبرة عملية.<br />وخلفية هندسية<span>.</span>
+            </h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <article>
+            <time data-i18n="freelanceDate">2022 – حتى الآن</time>
+            <div>
+              <h3 data-i18n="freelanceRole">مطوّر متكامل — عمل حر</h3>
+              <p data-i18n="freelanceText">
+                تطوير تطبيقات ويب بواجهات وخدمات خلفية، تكامل بوابات الدفع، ونشر
+                وإدارة التطبيقات.
+              </p>
+            </div>
+            <span class="timeline-type" dir="ltr">FULL-STACK</span>
+          </article>
+          <article>
+            <time data-i18n="viewDate">ديسمبر 2023 – أغسطس 2024</time>
+            <div>
+              <h3 data-i18n="viewRole">مطوّر واجهات أمامية — View Company</h3>
+              <p data-i18n="viewText">
+                عمل بدوام كامل على منصة تداول قائمة على البلوكتشين باستخدام
+                Next.js وReact.
+              </p>
+            </div>
+            <span class="timeline-type" dir="ltr">FRONTEND</span>
+          </article>
+          <article>
+            <time data-i18n="degreeDate">2019 – 2025</time>
+            <div>
+              <h3 data-i18n="degreeTitle">بكالوريوس الهندسة المعلوماتية</h3>
+              <p data-i18n="degreeText">جامعة تشرين — تخصص الذكاء الاصطناعي.</p>
+              <p class="gpa" data-i18n="degreeGpa">المعدل: 3.83 / 4.0</p>
+            </div>
+            <span class="timeline-type" dir="ltr">EDUCATION</span>
+          </article>
+        </div>
+      </section>
+      <section
+        class="skills-section section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="skillsEyebrow">
+                أدوات تتحوّل إلى حلول
+              </p>
+              <h2 id="skills-title" data-i18n="skillsTitle">
+                من الواجهة<br />إلى البنية التحتية<span>.</span>
+              </h2>
+            </div>
+            <p class="section-description" data-i18n="skillsDescription">
+              تقنيات ومجالات استخدمتها ضمن مشاريعي وخبرتي العملية، من التطبيقات
+              إلى البيانات والنشر.
+            </p>
+          </div>
+          <div class="skills-grid" id="skills-grid"></div>
+          <details class="toolkit">
+            <summary data-i18n="toolkit">
+              شاهد المزيد من المكتبات والأدوات
+            </summary>
+            <div id="toolkit-content" class="tags" dir="ltr"></div>
+          </details>
+        </div>
+      </section>
+      <section
+        class="about-section section wrap"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="about-label">
+          <p class="eyebrow" data-i18n="aboutEyebrow">الإنسان وراء الكود</p>
+          <div class="portrait">
+            <img
+              src="./img/me.jpg"
+              width="74"
+              height="74"
+              alt="Mouhammed Dbs"
+              loading="lazy"
+            /><span dir="ltr"
+              >Mouhammed Dbs<br /><small data-i18n="location"
+                >سوريا</small
+              ></span
+            >
+          </div>
+        </div>
+        <div class="about-copy">
+          <h2 id="about-title" data-i18n="aboutTitle">
+            أحبّ رؤية الصورة كاملة<span>.</span>
+          </h2>
+          <p data-i18n="aboutText">
+            أنا محمد دبس، مطوّر برمجيات من سوريا. أعمل على الواجهات الأمامية
+            والأنظمة الخلفية وتطبيقات الموبايل، وأستكشف تقاطع البرمجة مع الذكاء
+            الاصطناعي والعوالم ثلاثية الأبعاد وWeb3.
+          </p>
+          <p data-i18n="aboutText2">
+            أعمالي تمتد من لوحات الإدارة والتجارة الإلكترونية إلى أنظمة النقل
+            والأتمتة. أستمتع بربط أجزاء المنتج معاً: تجربة المستخدم، البيانات،
+            واجهات البرمجة والبنية التي تشغّله.
+          </p>
+          <div class="about-principles">
+            <span data-i18n="principle1">تفكير على مستوى المنتج</span
+            ><span data-i18n="principle2">تجربة واضحة للمستخدم</span
+            ><span data-i18n="principle3">اهتمام بالتفاصيل</span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="contact-section wrap"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <p class="eyebrow" data-i18n="contactEyebrow">
+          الفكرة القادمة تبدأ بمحادثة
+        </p>
+        <h2 id="contact-title" data-i18n="contactTitle">
+          لنصنع شيئاً<br /><em>يستحق التجربة.</em>
+        </h2>
+        <div class="email-row">
+          <a href="mailto:mouhammeddbs@gmail.com" dir="ltr"
+            >mouhammeddbs@gmail.com</a
+          ><button
+            id="copy-email"
+            class="copy-button"
+            type="button"
+            data-i18n="copy"
+          >
+            نسخ البريد
+          </button>
+        </div>
+        <p id="copy-status" class="copy-status" role="status"></p>
+        <div class="socials" dir="ltr">
+          <a
+            href="https://github.com/Mouhammed-Dbs"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          ><a
+            href="https://gitlab.com/Mouhammed-Dbs"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitLab</a
+          ><a
+            href="https://www.linkedin.com/in/mouhammed-dbs/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          ><a
+            href="https://t.me/MouhammedDbs"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="#home" class="footer-name" dir="ltr"
+        >MOUHAMMED DBS<span> / SOFTWARE DEVELOPER</span></a
+      ><span data-i18n="footer">مبني بشغف، من سوريا.</span
+      ><span dir="ltr">© <span id="year">2026</span></span>
+    </footer>
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <button
+        type="button"
+        class="dialog-close"
+        id="dialog-close"
+        aria-label="Close"
+      >
+        ×
+      </button>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
 </html>
